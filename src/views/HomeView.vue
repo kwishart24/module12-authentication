@@ -1,0 +1,17 @@
+<template>
+  <div class="home">
+    <Messages/>
+  </div>
+</template>
+
+<script>
+// @ is an alias to /src
+import Messages from '@/components/Messages.vue'
+
+export default {
+  name: 'HomeView',
+  components: {
+    Messages
+  }
+}
+</script>
